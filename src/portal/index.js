@@ -1,0 +1,13 @@
+// The management portal of School Directors and Branch Managers. It is loaded as one part of the app, after signing in.
+export * from './academics'
+export * from './announcements'
+export * from './approvals'
+export * from './branches'
+export * from './dashboard'
+export * from './finance'
+export * from './permissions'
+export * from './reports'
+export * from './settings'
+export { PortalShell } from './shell'
+export * from './staff'
+export { EditStudent, NewStudent, Student, Students } from './students'
